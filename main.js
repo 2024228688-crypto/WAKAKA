@@ -3,6 +3,7 @@
 // ==================================
 
 const filterButtons = document.querySelectorAll(".filter-btn");
+
 const productCards = document.querySelectorAll(".product-card");
 
 filterButtons.forEach(button => {
@@ -13,14 +14,19 @@ filterButtons.forEach(button => {
 
         // Update active button
         filterButtons.forEach(btn => {
+
             btn.classList.remove("active");
+
             btn.setAttribute("aria-pressed", "false");
+
         });
 
         this.classList.add("active");
+
         this.setAttribute("aria-pressed", "true");
 
-        // Show or hide product cards
+
+        // Show or hide products
         productCards.forEach(card => {
 
             const productCategory = card.dataset.category;
@@ -29,9 +35,13 @@ filterButtons.forEach(button => {
                 selectedCategory === "all" ||
                 selectedCategory === productCategory
             ) {
+
                 card.hidden = false;
+
             } else {
+
                 card.hidden = true;
+
             }
 
         });
@@ -46,7 +56,9 @@ filterButtons.forEach(button => {
 // ==================================
 
 const hamburger = document.getElementById("hamburger");
+
 const navLinks = document.getElementById("nav-links");
+
 
 hamburger.addEventListener("click", function () {
 
@@ -63,7 +75,9 @@ hamburger.addEventListener("click", function () {
 
 });
 
-// Close menu after clicking a navigation link
+
+// Close menu after clicking navigation links
+
 navLinks.querySelectorAll("a").forEach(link => {
 
     link.addEventListener("click", function () {
@@ -71,7 +85,12 @@ navLinks.querySelectorAll("a").forEach(link => {
         navLinks.classList.remove("show");
 
         hamburger.setAttribute("aria-expanded", "false");
-        hamburger.setAttribute("aria-label", "Open navigation menu");
+
+        hamburger.setAttribute(
+            "aria-label",
+            "Open navigation menu"
+        );
+
         hamburger.textContent = "☰";
 
     });
