@@ -1,4 +1,7 @@
-/* General Styling */
+/* =================================
+   GENERAL STYLING
+================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,16 +14,21 @@ body {
     color: #333;
 }
 
-/* Navigation Bar */
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
 .header {
     background-color: #ffffff;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .navbar {
     max-width: 1200px;
     margin: auto;
     padding: 18px 25px;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -47,6 +55,7 @@ body {
     text-decoration: none;
     color: #333;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 .nav-links a:hover,
@@ -62,7 +71,11 @@ body {
     cursor: pointer;
 }
 
-/* Menu Heading */
+
+/* =================================
+   MENU HEADING
+================================= */
+
 .menu-heading {
     text-align: center;
     padding: 65px 20px 35px;
@@ -86,7 +99,11 @@ body {
     line-height: 1.6;
 }
 
-/* Filter Buttons */
+
+/* =================================
+   CATEGORY FILTER BUTTONS
+================================= */
+
 .menu-section {
     max-width: 1200px;
     margin: auto;
@@ -105,8 +122,10 @@ body {
     padding: 12px 25px;
     border: 1px solid #d17b29;
     border-radius: 25px;
+
     background-color: white;
     color: #713f25;
+
     cursor: pointer;
     font-size: 15px;
     transition: 0.3s;
@@ -120,12 +139,16 @@ body {
 
 .filter-btn:focus-visible,
 .hamburger:focus-visible,
-a:focus-visible {
+.nav-links a:focus-visible {
     outline: 3px solid #713f25;
     outline-offset: 4px;
 }
 
-/* Product Grid */
+
+/* =================================
+   PRODUCT GRID
+================================= */
+
 .product-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -136,7 +159,9 @@ a:focus-visible {
     background-color: white;
     border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
     transition: transform 0.3s;
 }
 
@@ -170,32 +195,51 @@ a:focus-visible {
 .price {
     display: inline-block;
     margin-top: 15px;
+
     color: #d17b29;
     font-size: 18px;
     font-weight: bold;
 }
 
-/* Hide filtered products */
+
+/* =================================
+   HIDDEN PRODUCTS
+================================= */
+
 .product-card[hidden] {
     display: none;
 }
 
-/* Footer */
-footer {
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
     background-color: #713f25;
     color: white;
     text-align: center;
     padding: 22px;
 }
 
-/* Tablet */
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
 @media (max-width: 900px) {
+
     .product-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
 }
 
-/* Mobile */
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
 @media (max-width: 600px) {
 
     .navbar {
@@ -234,4 +278,5 @@ footer {
         padding: 10px 16px;
         font-size: 13px;
     }
+
 }
